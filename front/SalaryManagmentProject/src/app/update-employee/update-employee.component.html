@@ -1,0 +1,99 @@
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <h3 class="text-center mb-4">Update Employee</h3>
+            <form (ngSubmit)="onSubmit()" class="p-4 border rounded shadow-sm">
+                <!-- First Name -->
+                <div class="form-group">
+                    <label for="fname">First Name</label>
+                    <input type="text" [(ngModel)]="employee.fname" name="fname" class="form-control" id="fname" placeholder="Enter First Name" required>
+                </div>
+
+                <!-- Last Name -->
+                <div class="form-group">
+                    <label for="lname">Last Name</label>
+                    <input type="text" [(ngModel)]="employee.lname" name="lname" class="form-control" id="lname" placeholder="Enter Last Name" required>
+                </div>
+
+                <!-- Adresse -->
+                <div class="form-group">
+                    <label for="adresse">Adresse</label>
+                    <input type="text" [(ngModel)]="employee.adresse" name="adresse" class="form-control" id="adresse" placeholder="Enter Address" required>
+                </div>
+
+                <!-- Username -->
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" [(ngModel)]="employee.username" name="username" class="form-control" id="username" placeholder="Enter Username" required>
+                </div>
+
+                <!-- Password -->
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" [(ngModel)]="employee.password" name="password" class="form-control" id="password" placeholder="Enter Password" required>
+                </div>
+
+                <!-- Role -->
+                <div class="form-group">
+                    <label for="role">Role</label>
+                    <input type="text" [(ngModel)]="employee.role" name="role" class="form-control" id="role" placeholder="Enter Role" required>
+                </div>
+
+                <!-- Phone -->
+                <div class="form-group">
+                    <label for="tel">Phone</label>
+                    <input type="text" [(ngModel)]="employee.tel" name="tel" class="form-control" id="tel" placeholder="Enter Phone Number" required>
+                </div>
+
+                <!-- Email -->
+                <div class="form-group">
+                    <label for="mail">Email</label>
+                    <input type="email" [(ngModel)]="employee.mail" name="mail" class="form-control" id="mail" placeholder="Enter Email" required>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="form-group text-center">
+                    <button type="submit" class="btn btn-success btn-lg">Update</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<style>
+    /* Style pour le formulaire */
+    form {
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 1.5rem;
+        border: 1px solid #ddd;
+        border-radius: 0.75rem;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .form-group {
+        margin-bottom: 1.5rem;
+    }
+
+    .form-control {
+        border-radius: 0.5rem;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    .btn {
+        font-size: 1.1rem;
+        padding: 10px 20px;
+        border-radius: 1rem;
+        transition: background-color 0.3s;
+    }
+
+    .btn:hover {
+        background-color: #218838;
+    }
+
+    h3 {
+        font-size: 2rem;
+        color: #333;
+        font-weight: 600;
+    }
+</style>

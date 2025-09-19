@@ -1,0 +1,72 @@
+<div class="container mt-5 p-4 bg-light rounded shadow">
+    <h2 class="text-center text-primary mb-4">Importer un fichier JSON</h2>
+    <div class="form-group">
+        <label for="fileInput" class="form-label font-weight-bold">Sélectionnez un fichier JSON :</label>
+        <input 
+            type="file" 
+            id="fileInput" 
+            class="form-control-file border p-2" 
+            (change)="onFileSelected($event)" 
+            accept=".json" 
+        />
+    </div>
+    <button 
+        class="btn btn-primary btn-block mt-3" 
+        [disabled]="!selectedFile" 
+        (click)="onUpload()"
+    >
+        Importer
+    </button>
+</div>
+
+<style>
+    /* Container Styles */
+    .container {
+        max-width: 600px;
+        background-color: #f9f9f9;
+        border-radius: 8px;
+        box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Header Styles */
+    h2 {
+        font-size: 1.8rem;
+        font-weight: 600;
+        color: #007bff;
+    }
+
+    /* Input File Styles */
+    #fileInput {
+        margin-top: 10px;
+        border: 2px dashed #007bff;
+        padding: 15px;
+        border-radius: 8px;
+        transition: border-color 0.3s ease;
+    }
+
+    #fileInput:hover,
+    #fileInput:focus {
+        border-color: #0056b3;
+        outline: none;
+    }
+
+    /* Button Styles */
+    .btn-primary {
+        font-size: 1rem;
+        padding: 10px 20px;
+        background-color: #007bff;
+        border-color: #007bff;
+        transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .btn-primary:hover {
+        background-color: #0056b3;
+        box-shadow: 0px 4px 10px rgba(0, 91, 187, 0.5);
+    }
+
+    .btn-primary:disabled {
+        background-color: #cccccc;
+        border-color: #cccccc;
+        cursor: not-allowed;
+    }
+</style>

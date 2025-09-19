@@ -1,0 +1,73 @@
+<h3 class="text-center my-4">Create Employee</h3>
+
+<form (ngSubmit)="onSubmit()" class="p-4 border rounded shadow-sm">
+    <div class="form-group">
+        <label for="fname">First Name</label>
+        <input type="text" [(ngModel)]="employee.fname" name="fname" class="form-control" id="fname" placeholder="First Name" required>
+    </div>
+    <div class="form-group">
+        <label for="lname">Last Name</label>
+        <input type="text" [(ngModel)]="employee.lname" name="lname" class="form-control" id="lname" placeholder="Last Name" required>
+    </div>
+    <div class="form-group">
+        <label for="adresse">Adresse</label>
+        <input type="text" [(ngModel)]="employee.adresse" name="adresse" class="form-control" id="adresse" placeholder="Adresse" required>
+    </div>
+    <div class="form-group">
+        <label for="username">Username</label>
+        <input type="text" [(ngModel)]="employee.username" name="username" class="form-control" id="username" placeholder="Username" required>
+    </div>
+    <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" [(ngModel)]="employee.password" name="password" class="form-control" id="password" placeholder="Password" required>
+    </div>
+    <div class="form-group">
+        <label for="role">Role</label>
+        <input type="text" [(ngModel)]="employee.role" name="role" class="form-control" id="role" placeholder="Role" required>
+    </div>
+    <div class="form-group">
+        <label for="tel">Phone</label> 
+        <input type="text" [(ngModel)]="employee.tel" name="tel" class="form-control" id="tel" placeholder="Phone" required>
+    </div>
+    <div class="form-group">
+        <label for="mail">Email</label> 
+        <input type="email" [(ngModel)]="employee.mail" name="mail" class="form-control" id="mail" placeholder="Email" required>
+    </div> 
+    <div class="form-group text-center">
+        <button class="btn btn-success" type="submit">Save</button>
+    </div>    
+</form>
+
+<style>
+    /* Style pour le formulaire */
+    form {
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    .form-group {
+        margin-bottom: 1.5rem;
+    }
+
+    .form-control {
+        border-radius: 0.5rem;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    button[type="submit"] {
+        padding: 10px 20px;
+        font-size: 1.1rem;
+        border-radius: 1rem;
+        transition: background-color 0.3s;
+    }
+
+    button[type="submit"]:hover {
+        background-color: #28a745;
+    }
+
+    h3 {
+        font-size: 2rem;
+        color: #333;
+        font-weight: 600;
+    }
+</style>
